@@ -29,7 +29,7 @@
 <details>
   <summary> 𝓅𝓉-𝒻𝓇𝒾𝑒𝓃𝒹𝓈𝒽𝒾𝓅𝓈 !</summary>
 <p align="center">
-<img <a  src="https://media.discordapp.net/attachments/1131226977253204020/1538351332942020668/Screenshot_907.png?ex=6a962352&is=6a94d1d2&hm=9925e068218c33bc7dda96b66d42d18557d2e2642dd2b6da3017293e3049dfb4&=&format=webp&quality=lossless"/> </a><img <a  src="https://media.discordapp.net/attachments/1131226977253204020/1538351333164454019/IMG_2397.png?ex=6a962353&is=6a94d1d3&hm=b16c2f3e6184e954f5866a544ff3029a87f8f188857afa2a6c417f9acccd61c6&=&format=webp&quality=lossless"/> </a>
+<img <a  src="https://media.discordapp.net/attachments/1131226977253204020/1538351332942020668/Screenshot_907.png?ex=6a9f5dd2&is=6a9e0c52&hm=c869d0d9330da2403e7c9915ae3236f93e70feaf93c170e8eb729967767b4de5&=&format=webp&quality=lossless"/> </a><img <a  src="https://media.discordapp.net/attachments/1131226977253204020/1538351333164454019/IMG_2397.png?ex=6a962353&is=6a94d1d3&hm=b16c2f3e6184e954f5866a544ff3029a87f8f188857afa2a6c417f9acccd61c6&=&format=webp&quality=lossless"/> </a>
 </p>
 </details>
 
