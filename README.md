@@ -10,12 +10,12 @@
 
 <img src="https://64.media.tumblr.com/efdfe0ca510c739711fcb3f84b8c651b/fddc41519840151a-17/s1280x1920/56bbe2c0310ed2e0a8524c57998739eaf0d90ae6.pnj" width="1000">
 
-<img width="1500" height="1000" alt=" " src="https://media.discordapp.net/attachments/1131226977253204020/1535756167383355502/Untitled4_20260809050346.png?ex=6a973e63&is=6a95ece3&hm=6dab0af2f642fd8b08f0ad9316a1de137b4892c92950b7d5974f4977d23f50a7&=&format=webp&quality=lossless&width=1024&height=682" />
+<img width="1500" height="1000" alt=" " src="https://media.discordapp.net/attachments/1131226977253204020/1535756167383355502/Untitled4_20260809050346.png?ex=6aa861e3&is=6aa71063&hm=9adc0275fb25ec2d1208b25809f27bcf4d6f08afd3d4c732165ff5d2c03cfc49&=&format=webp&quality=lossless&width=1024&height=682" />
 
   <br>
 
 <p align="center">
- <a href="https://yumixx.atabook.org/"><img src="https://media.discordapp.net/attachments/1131226977253204020/1535778939451089006/Untitled6_20260809063657.png?ex=6a9fe558&is=6a9e93d8&hm=9114c7ec5d28414e9c3cf0a4c854d21188e188fd62f96afc48c6c2fcfd3024d9&=&format=webp&quality=lossless&width=150&height=150"/> </a>　　　<a href="https://myumixx.straw.page/"><img src="https://media.discordapp.net/attachments/1131226977253204020/1535779794552225894/Untitled6_20260809064027.png?ex=6a9fe624&is=6a9e94a4&hm=3b9185517094ff811ef1c0fe62db1205a1144b4a5f51d68187c85c259361e938&=&format=webp&quality=lossless&width=150&height=150"/> </a>　　　<a href="https://en.pronouns.page/@youryumii"><img src="https://media.discordapp.net/attachments/1131226977253204020/1539746250054697061/Untitled6_20260820052140.png?ex=6a9fd3b1&is=6a9e8231&hm=848a770037295e50a59f01f6650b8ff2df583b6cf5bd3bdbf53cf32e788a4dc3&=&format=webp&quality=lossless&width=150&height=150"/> </a>
+ <a href="https://yumixx.atabook.org/"><img src="https://media.discordapp.net/attachments/1131226977253204020/1535778939451089006/Untitled6_20260809063657.png?ex=6aa87718&is=6aa72598&hm=d33cc02649f00910164ef880f7d2f07711f1135103f752d42fb39159d5fb3ec1&=&format=webp&quality=lossless&width=150&height=150"/> </a>　　　<a href="https://myumixx.straw.page/"><img src="https://media.discordapp.net/attachments/1131226977253204020/1535779794552225894/Untitled6_20260809064027.png?ex=6aa877e4&is=6aa72664&hm=2640ad61eb4e32c2d3d5ee78e8cb1c7435b6bb03a017e10782216e21536f34ea&=&format=webp&quality=lossless&width=150&height=150"/> </a>　　　<a href="https://en.pronouns.page/@youryumii"><img src="https://media.discordapp.net/attachments/1131226977253204020/1539746250054697061/Untitled6_20260820052140.png?ex=6aa86571&is=6aa713f1&hm=73c9f5fe05831472703ad0d17daeddfb242bac0904f99d4e93bd7d9a39497f6a&=&format=webp&quality=lossless&width=150&height=150"/> </a>
 </p>
 
 <img src="https://64.media.tumblr.com/efdfe0ca510c739711fcb3f84b8c651b/fddc41519840151a-17/s1280x1920/56bbe2c0310ed2e0a8524c57998739eaf0d90ae6.pnj" width="1000">
