@@ -8,4 +8,4 @@
 ">𝒫𝑜𝓃𝓎𝓉𝑜𝓌𝓃𝓈-𝓇𝑒𝓌𝒶𝓇𝒹𝓈
 </a></a> ‎ . ‎ <a href="https://github.com/pt-icon">𝓅𝓉-𝒾𝒸𝑜𝓃
 </a> ‎ . ‎ <a href="https://github.com/PT-FANtastic-Hall">𝒫𝒯-𝐹𝒜𝒩𝓉𝒶𝓈𝓉𝒾𝒸-𝐻𝒶𝓁𝓁
-</a> ‎ . ‎ <a href="https://github.com/pt-fashion">𝓅𝓉 𝒻𝒶𝓈𝒽𝒾𝑜𝓃</a> ‎ . ‎ ‎<a href="https://github.com/pt-friendships">𝓅𝓉-𝒻𝓇𝒾𝑒𝓃𝒹𝓈𝒽𝒾𝓅𝓈</a> ‎ . ‎ <a href="https://github.com/ponychievements">𝓅𝑜𝓃𝓎𝒸𝒽𝒾𝑒𝓋𝑒𝓂𝑒𝓃𝓉𝓈</a> ‎  ‎ ‎ & ‎ ‎ ‎  <a href="https://github.com/PinkieWinkiee">𝒫𝒾𝓃𝓀𝒾𝑒𝒲𝒾𝓃𝓀𝒾𝑒𝑒</a> ‎   .ᐟ
+</a> ‎ . ‎ <a href="https://github.com/pt-fashion">𝓅𝓉 𝒻𝒶𝓈𝒽𝒾𝑜𝓃</a> ‎ . ‎ ‎<a href="https://github.com/pt-friendships">𝓅𝓉-𝒻𝓇𝒾𝑒𝓃𝒹𝓈𝒽𝒾𝓅𝓈</a> ‎ . ‎ <a href="https://github.com/ponychievements">𝓅𝑜𝓃𝓎𝒸𝒽𝒾𝑒𝓋𝑒𝓂𝑒𝓃𝓉𝓈</a> .ᐟ
